@@ -1,3 +1,15 @@
 Welcome to the RobotCar wiki!
 
+The board used for motor control and sensor data acquisition is APM 2.5:
+
 ![APM 2.5](http://ardupilot.org/copter/_images/apm25.3.jpg)
+
+### Speed control
+
+On one of the wheels I added a quadrature encoder for speed control. It is attached to the car's structure with a 3D part, and inside the wheel there is another part that acts as an encoder. 3D mode can be found [here](https://github.com/AngelJMC/RobotCar/tree/master/3D): 
+
+![Optical Encoder](https://cdn.sparkfun.com//assets/parts/2/6/6/5/09208-1.jpg)
+
+
+
+
