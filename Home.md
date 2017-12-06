@@ -10,6 +10,7 @@ On one of the wheels I added a quadrature encoder for speed control. It is attac
 
 ![Optical Encoder](https://cdn.sparkfun.com//assets/parts/2/6/6/5/09208-1.jpg)
 
+The encoder is calibrated for operation from **4.5 V to 5.5 V**. The two outputs of the encoder are digital outputs that can be connected directly to digital input pins on most microcontrollers.
 
 
 
