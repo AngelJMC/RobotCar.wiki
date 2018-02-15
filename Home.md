@@ -6,7 +6,7 @@ The board used for motor control and sensor data acquisition is APM 2.5:
 
 ### Speed control
 
-On one of the wheels I added a quadrature encoder for speed control. It is attached to the car's structure with a 3D part (Encoder Sensor Holder), and inside the wheel there is another part that acts as an encoder (Encoder disk). 3D mode can be found [here](https://github.com/AngelJMC/RobotCar/tree/master/3D):
+On one of the wheels I added a quadrature encoder for speed control. The encoder sensor is attached to the car's structure with a 3D part, and inside the wheel there is another part that acts as the encoder disk. 3D mode can be found [here](https://github.com/AngelJMC/RobotCar/tree/master/3D):
 
 To download the **stl** files you can click on the following images
 
