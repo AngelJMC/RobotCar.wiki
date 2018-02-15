@@ -12,7 +12,7 @@ On one of the wheels I added a quadrature encoder for speed control. It is attac
 
 The encoder is calibrated for operation from **4.5 V to 5.5 V**. The two outputs of the encoder are digital outputs that can be connected directly to digital input pins on most microcontrollers. Here, the two outputs are connected to digital inputs 2 and 3 (Arduino Mega), configured as external interrupts.
 
-
-
+![Encoder disk](https://raw.githubusercontent.com/AngelJMC/RobotCar/master/doc/img/encoder_disk.png)
+![Encoder sensor holder](https://raw.githubusercontent.com/AngelJMC/RobotCar/master/doc/img/encoder_sensor_holder.png)
 
 
