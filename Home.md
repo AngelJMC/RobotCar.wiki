@@ -11,10 +11,10 @@ On one of the wheels I added a quadrature encoder for speed control. It is attac
 To download the **stl** files you can click on the following images
 
 <a href="https://github.com/AngelJMC/RobotCar/blob/master/3D/encoder_disk.stl">
-<img src="https://raw.githubusercontent.com/AngelJMC/RobotCar/master/doc/img/encoder_disk.png" height="300">
+<img src="https://raw.githubusercontent.com/AngelJMC/RobotCar/master/doc/img/encoder_disk.png" height="200">
 </a>
 <a href="https://github.com/AngelJMC/RobotCar/blob/master/3D/encoder_sensor_holder.stl">
-<img src="https://raw.githubusercontent.com/AngelJMC/RobotCar/master/doc/img/encoder_sensor_holder.png" height="300">
+<img src="https://raw.githubusercontent.com/AngelJMC/RobotCar/master/doc/img/encoder_sensor_holder.png" height="200">
 </a>
 
 ![Optical Encoder](https://cdn.sparkfun.com//assets/parts/2/6/6/5/09208-1.jpg)
