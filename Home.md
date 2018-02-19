@@ -7,9 +7,7 @@ The board used for motor control and sensor data acquisition is APM 2.5:
 ## Motor control
 
 The motor is powered by the L298N driver. Although the driver can control up to two DC motors, in our case we will only use one, and it will allow us to control both the speed and direction of motor rotation.
-
-<img src="https://github.com/AngelJMC/RobotCar/blob/master/doc/img/driver_L298N.jpg" height="600">
-
+<img src="https://github.com/AngelJMC/RobotCar/blob/master/doc/img/driver_L298N.jpg" height="500">
 ### Motor driver L298N
 
  
