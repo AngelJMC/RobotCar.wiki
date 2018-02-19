@@ -4,7 +4,19 @@ The board used for motor control and sensor data acquisition is APM 2.5:
 
 ![APM 2.5](http://ardupilot.org/copter/_images/apm25.3.jpg)
 
-### Speed control
+## Motor control
+
+The motor is powered by the L298N driver. Although the driver can control up to two DC motors, in our case we will only use one, and it will allow us to control both the speed and direction of motor rotation.
+
+![Motor Encoder](https://github.com/AngelJMC/RobotCar/blob/master/doc/img/driver_L298N.jpg)
+
+
+
+
+### Motor driver L298N
+
+ 
+### Encoder
 
 On one of the wheels I added a quadrature encoder for speed control. The encoder sensor is attached to the car's structure with a 3D part, and inside the wheel there is another part that acts as the encoder disk. 3D mode can be found [here](https://github.com/AngelJMC/RobotCar/tree/master/3D):
 
@@ -17,9 +29,17 @@ To download the **stl** files you can click on the following images
 <img src="https://raw.githubusercontent.com/AngelJMC/RobotCar/master/doc/img/encoder_sensor_holder.png" height="200">
 </a>
 
+The encoder is calibrated for operation from **4.5 V to 5.5 V**. The two outputs of the encoder are digital outputs that can be connected directly to digital input pins on most microcontrollers. Here, the two outputs are connected to digital inputs 2 and 3 (Arduino Mega), configured as external interrupts.
+
 ![Optical Encoder](https://cdn.sparkfun.com//assets/parts/2/6/6/5/09208-1.jpg)
 
-The encoder is calibrated for operation from **4.5 V to 5.5 V**. The two outputs of the encoder are digital outputs that can be connected directly to digital input pins on most microcontrollers. Here, the two outputs are connected to digital inputs 2 and 3 (Arduino Mega), configured as external interrupts.
+The encoder is used as an element of the vehicle odometry (position and speed) and also for the closed loop motor control.
+
+
+
+### Servo 
+
+
 
 
 
