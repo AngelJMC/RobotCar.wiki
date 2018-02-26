@@ -1,6 +1,6 @@
 Welcome to the RobotCar wiki!
 
-The board used for motor control and sensor data acquisition is APM 2.5:
+The board used for motor control and sensor data acquisition is [APM 2.5](http://ardupilot.org/copter/docs/common-apm25-and-26-overview.html):
 
 ![APM 2.5](http://ardupilot.org/copter/_images/apm25.3.jpg)
 
