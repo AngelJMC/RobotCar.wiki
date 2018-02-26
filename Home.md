@@ -17,28 +17,28 @@ The motor is powered by the L298N driver. The driver can control up to two DC mo
 
  <table style="width:100%">
   <tr>
-    <th>L298N Board</th><th> APM 2.6</th><th> Arduino Mega</th><th> Battery </th><th> Motor </th>
+    <th>L298N Board</th><th> APM 2.6 (Ard. Mega)</th><th> Battery </th><th> Motor </th>
   </tr>
   <tr>
-    <td> ENA </td> <td> 3 (OUTPUT) </td> <td> 8 </td><td> - </td><td> - </td>
+    <td> ENA </td> <td> 3-OUTPUT ( 8 ) </td><td> - </td><td> - </td>
   </tr>
   <tr>
-    <td> IN1</td> <td> 4 (OUTPUT) </td> <td> 7 </td> <td> - </td> <td> - </td>
+    <td> IN1</td> <td> 4-OUTPUT ( 7 )</td> <td> - </td> <td> - </td>
   </tr>
   <tr>
-    <td> IN2 </td><td> 5 (OUTPUT) </td><td> 6</td><td> - </td><td> - </td>
+    <td> IN2 </td><td> 5-OUTPUT ( 6 )</td><td> - </td><td> - </td>
   </tr>
   <tr>
-    <td> VMS </td><td> - </td><td> - </td> <td> 12V </td><td> </td>
+    <td> VMS </td><td> - </td> <td> 12V </td><td> </td>
   </tr>
   <tr>
-    <td> GND</td><td> - </td><td> - </td> <td> GND </td><td> </td>
+    <td> GND</td><td> - </td><td> GND </td><td> </td>
   </tr>
   <tr>
-    <td> MOTOR A </td><td> - </td><td> - </td> <td> - </td><td> M+ </td>
+    <td> MOTOR A </td><td> - </td><td> - </td><td> M+ </td>
   </tr>
   <tr>
-    <td> MOTOR A</td><td> - </td><td> - </td> <td> - </td><td> M- </td>
+    <td> MOTOR A</td><td> - </td><td> - </td><td> M- </td>
   </tr>
 </table> 
 
@@ -66,19 +66,19 @@ The encoder is used as an element of the vehicle odometry (position and speed) a
 
  <table style="width:100%">
   <tr>
-    <th>Encoder Board</th><th> APM 2.6</th><th> Arduino Mega</th>
+    <th>Encoder Board</th><th> APM 2.6 (Ard. Mega)</th>
   </tr>
   <tr>
-    <td> OUTA </td> <td> 6 (OUTPUT) </td> <td> 3 </td>
+    <td> OUTA </td> <td> 6-OUTPUT ( 3 )</td>
   </tr>
   <tr>
-    <td> OUTB</td> <td> 7 (OUTPUT) </td> <td> 2 </td>
+    <td> OUTB</td> <td> 7-OUTPUT ( 2 )</td>
   </tr>
   <tr>
-    <td> Vcc </td><td> +5V </td><td>  +5V </td>
+    <td> Vcc </td><td> +5V </td>
   </tr>
   <tr>
-    <td> GND </td><td> GND </td><td> GND </td> 
+    <td> GND </td><td> GND </td>
   </tr>
 </table> 
 
@@ -96,16 +96,16 @@ The original servo has been replaced by a [MG90S](https://engineering.tamu.edu/m
 
  <table style="width:100%">
   <tr>
-    <th> Servo </th><th> APM 2.6</th><th> Arduino Mega</th>
+    <th> Servo </th><th> APM 2.6 (Ard. Mega)</th>
   </tr>
   <tr>
-    <td> Signal </td> <td> 2 (OUTPUT) </td> <td> 11 </td>
+    <td> Signal </td> <td> 2-OUTPUT ( 11 )</td>
   </tr>
   <tr>
-    <td> Vcc </td><td> +5V </td><td>  +5V </td>
+    <td> Vcc </td><td> +5V </td>
   </tr>
   <tr>
-    <td> GND </td><td> GND </td><td> GND </td> 
+    <td> GND </td><td> GND </td>
   </tr>
 </table> 
 
