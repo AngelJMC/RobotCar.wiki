@@ -13,7 +13,7 @@ The motor is powered by the L298N driver. The driver can control up to two DC mo
 <img src="https://github.com/AngelJMC/RobotCar/blob/master/doc/img/driver_L298N.jpg" height="500" >
 </p>
 
-#### L298N board connection
+#### L298N board connections
 
  <table style="width:100%">
   <tr>
@@ -62,7 +62,7 @@ The encoder is calibrated for operation from **4.5 V to 5.5 V**. The two outputs
 </p>
 The encoder is used as an element of the vehicle odometry (position and speed) and also for the closed loop motor control.
 
-#### Encoder board connection
+#### Encoder board connections
 
  <table style="width:100%">
   <tr>
@@ -92,6 +92,21 @@ The original servo has been replaced by a [MG90S](https://engineering.tamu.edu/m
 </a>
 </p>
 
+#### Servo connections
 
+ <table style="width:100%">
+  <tr>
+    <th> Servo </th><th> APM 2.6</th><th> Arduino Mega</th>
+  </tr>
+  <tr>
+    <td> Signal </td> <td> 2 (OUTPUT) </td> <td> 11 </td>
+  </tr>
+  <tr>
+    <td> Vcc </td><td> +5V </td><td>  +5V </td>
+  </tr>
+  <tr>
+    <td> GND </td><td> GND </td><td> GND </td> 
+  </tr>
+</table> 
 
 
