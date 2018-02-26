@@ -13,30 +13,32 @@ The motor is powered by the L298N driver. The driver can control up to two DC mo
 <img src="https://github.com/AngelJMC/RobotCar/blob/master/doc/img/driver_L298N.jpg" height="500" >
 </p>
 
-#### Connection to the control board
+#### L298N board connection
 
  <table style="width:100%">
   <tr>
-    <th>L298N Board</th>
-    <th> APM 2.6</th>
-    <th> Arduino Mega</th>
-    <th> Battery </th>
-    <th> Motor </th>
+    <th>L298N Board</th><th> APM 2.6</th><th> Arduino Mega</th><th> Battery </th><th> Motor </th>
   </tr>
   <tr>
-    <td> ENA </td> <td> 3 (OUTPUT) </td> <td> 8 </td>
-    <td> - </td>
-    <td> - </td>
+    <td> ENA </td> <td> 3 (OUTPUT) </td> <td> 8 </td><td> - </td><td> - </td>
   </tr>
   <tr>
     <td> IN1</td> <td> 4 (OUTPUT) </td> <td> 7 </td> <td> - </td> <td> - </td>
-
   </tr>
   <tr>
-    <td> IN2 </td><td> 5 (OUTPUT) </td><td> 6</td>    <td> - </td><td> - </td>
+    <td> IN2 </td><td> 5 (OUTPUT) </td><td> 6</td><td> - </td><td> - </td>
   </tr>
   <tr>
-    <td> MOTOR A </td><td> - </td><td> - </td> <td> - </td><td> - </td>
+    <td> VMS </td><td> - </td><td> - </td> <td> 12V </td><td> </td>
+  </tr>
+  <tr>
+    <td> GND</td><td> - </td><td> - </td> <td> GND </td><td> </td>
+  </tr>
+  <tr>
+    <td> MOTOR A </td><td> - </td><td> - </td> <td> - </td><td> M+ </td>
+  </tr>
+  <tr>
+    <td> MOTOR A</td><td> - </td><td> - </td> <td> - </td><td> M- </td>
   </tr>
 </table> 
 
