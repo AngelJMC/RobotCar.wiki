@@ -62,6 +62,23 @@ The encoder is calibrated for operation from **4.5 V to 5.5 V**. The two outputs
 </p>
 The encoder is used as an element of the vehicle odometry (position and speed) and also for the closed loop motor control.
 
+ <table style="width:100%">
+  <tr>
+    <th>Encoder Board</th><th> APM 2.6</th><th> Arduino Mega</th><th> Battery </th><th> Motor </th>
+  </tr>
+  <tr>
+    <td> ENA </td> <td> 3 (OUTPUT) </td> <td> 8 </td><td> - </td><td> - </td>
+  </tr>
+  <tr>
+    <td> IN1</td> <td> 4 (OUTPUT) </td> <td> 7 </td> <td> - </td> <td> - </td>
+  </tr>
+  <tr>
+    <td> IN2 </td><td> 5 (OUTPUT) </td><td> 6</td><td> - </td><td> - </td>
+  </tr>
+  <tr>
+    <td> VMS </td><td> - </td><td> - </td> <td> 12V </td><td> </td>
+  </tr>
+</table> 
 ## Servo 
 
 The original servo has been replaced by a [MG90S](https://engineering.tamu.edu/media/4247823/ds-servo-mg90s.pdf) servo to control the vehicle direction. A 3D part has been printed to attach the new servo to the vehicle housing.
